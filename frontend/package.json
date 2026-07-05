@@ -1,0 +1,52 @@
+{
+  "name": "ai-spotify-discovery-frontend",
+  "version": "1.0.0",
+  "description": "AI-Native Music Discovery Assistant for Spotify",
+  "private": true,
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-scripts": "5.0.1",
+    "axios": "^1.6.2",
+    "react-router-dom": "^6.20.0",
+    "spotify-web-api-js": "^1.5.2"
+  },
+  "devDependencies": {
+    "@testing-library/react": "^14.1.2",
+    "@testing-library/jest-dom": "^6.1.5",
+    "@testing-library/user-event": "^14.5.1",
+    "tailwindcss": "^3.3.6",
+    "autoprefixer": "^10.4.16",
+    "postcss": "^8.4.32",
+    "eslint": "^8.55.0",
+    "eslint-config-react-app": "^7.0.1"
+  },
+  "scripts": {
+    "build:css": "tailwindcss -i ./src/index.css -o ./src/tailwind.generated.css",
+    "prestart": "npm run build:css",
+    "start": "react-scripts start",
+    "prebuild": "npm run build:css",
+    "build": "react-scripts build",
+    "test": "react-scripts test",
+    "eject": "react-scripts eject",
+    "lint": "eslint src/**/*.{js,jsx}",
+    "format": "prettier --write src/**/*.{js,jsx}"
+  },
+  "eslintConfig": {
+    "extends": [
+      "react-app"
+    ]
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  }
+}
