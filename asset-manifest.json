@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/AI-Spotify/static/css/main.13f1be0a.css",
+    "main.js": "/AI-Spotify/static/js/main.1afb948a.js",
+    "index.html": "/AI-Spotify/index.html",
+    "main.13f1be0a.css.map": "/AI-Spotify/static/css/main.13f1be0a.css.map",
+    "main.1afb948a.js.map": "/AI-Spotify/static/js/main.1afb948a.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.13f1be0a.css",
+    "static/js/main.1afb948a.js"
+  ]
+}
