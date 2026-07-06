@@ -8,7 +8,7 @@ const Login = () => {
   const { login } = useAuth();
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState(null);
-  const showDemoLogin = process.env.NODE_ENV !== 'production';
+  const showDemoLogin = process.env.NODE_ENV !== 'production' || process.env.REACT_APP_STATIC_DEMO === 'true';
 
   useEffect(() => {
     const params = new URLSearchParams(window.location.search);

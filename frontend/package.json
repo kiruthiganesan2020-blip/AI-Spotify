@@ -1,6 +1,7 @@
 {
   "name": "ai-spotify-discovery-frontend",
   "version": "1.0.0",
+  "homepage": "https://kiruthiganesan2020-blip.github.io/AI-Spotify",
   "description": "AI-Native Music Discovery Assistant for Spotify",
   "private": true,
   "dependencies": {
